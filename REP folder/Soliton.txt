@@ -1,0 +1,141 @@
+Got it Dhars 👍
+Here’s a **clear + practical way** to prepare for a **Soliton drive**, without panic.
+
+---
+
+## 🔑 Big Picture: What Soliton Usually Tests
+
+They mainly check **3 things**:
+
+1. **Aptitude (Math + Logic)**
+2. **Core basics (CS / Circuits / Physics)**
+3. **Programming thinking (not hardcore coding)**
+
+You don’t need to master *everything* — **clarity in basics > advanced tricks**.
+
+---
+
+## 1️⃣ Aptitude – MOST IMPORTANT (High weightage)
+
+Focus on **patterns + standard formulas**.
+
+### 🔹 Must-do topics
+
+* **Percentages** → successive % change, profit & loss
+* **Ratio & Proportion**
+* **Time & Work**
+* **Time, Speed & Distance**
+* **Number series / pattern recognition**
+* **Permutations & Combinations (basic seating/counting)**
+* **Probability (simple + conditional)**
+
+👉 Tip:
+Don’t solve long theory.
+👉 **Practice MCQs + learn shortcuts**.
+
+---
+
+## 2️⃣ Engineering Math (Selective)
+
+You DON’T need full depth. Just common models.
+
+### 🔹 High-yield areas
+
+* Coordinate Geometry (circle, parabola basics)
+* Sequences & Series (GP, simple recurrence)
+* Differentiation (derivative at a point, basic applications)
+* Trigonometry (heights & distances)
+
+👉 Tip:
+Remember **standard results**, not derivations.
+
+---
+
+## 3️⃣ Core Subjects (Only Basics)
+
+They won’t go deep like semester exams.
+
+### 🟦 Physics
+
+* Kinematics (equations of motion)
+* Work–Energy
+* Gravitation (escape velocity, g)
+* Current electricity (Ohm’s law, simple circuits)
+
+👉 Expect **1–2 conceptual MCQs**, not numericals marathon.
+
+---
+
+### 🟦 Circuits & Electronics
+
+* Ohm’s Law
+* Kirchhoff’s laws (idea)
+* Digital logic gates
+* Boolean laws (AND, OR, NOT)
+
+👉 Learn **truth tables + simple logic**.
+
+---
+
+## 4️⃣ Programming & DSA (Logic > Syntax)
+
+They don’t expect LeetCode hard.
+
+### 🔹 Must-know
+
+* Arrays & strings
+* Loops & conditions
+* Pointers (basic idea)
+* Recursion (simple)
+* Tree traversal idea (inorder / preorder)
+* Output-based questions
+
+👉 Focus on **“What will be the output?”**
+
+---
+
+## 5️⃣ How to Study SMART (Very Important)
+
+Since time is less 👇
+
+### ✅ Strategy
+
+* **Aptitude → 60% time**
+* **Programming → 25% time**
+* **Core → 15% time**
+
+### ✅ How to practice
+
+* Solve **previous Soliton-style MCQs**
+* Revise **formulas daily**
+* Avoid new topics at the last minute
+
+---
+
+## 6️⃣ Interview Round (If shortlisted)
+
+They’ll ask:
+
+* Tell me about yourself
+* Basics of your favorite subject
+* One simple coding/logic question
+* Attitude & communication
+
+👉 Be confident, honest, and calm.
+
+---
+
+## 🔥 Final Motivation
+
+You don’t need perfection.
+You need **clarity + confidence + consistency**.
+
+I’m with you for:
+
+* Daily study plan
+* Aptitude shortcuts
+* Programming questions
+* Mock interviews
+
+👉 Just tell me:
+**“Start Soliton day-wise plan”** and we’ll go step by step 💪😄
